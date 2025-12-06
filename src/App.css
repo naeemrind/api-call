@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+}
+
+h1 {
+  background-color: #132d44;
+  padding: 1rem;
+  color: white;
+  margin-bottom: 2rem;
+}
+
+h2 {
+  color: #010b14;
+  padding: 0.5rem 2rem;
+}
+
+h4 {
+  padding: 1.4rem;
+}
